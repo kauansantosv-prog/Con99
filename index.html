@@ -571,7 +571,7 @@
         ? "55" + digitsOnly
         : digitsOnly;
 
-      const textMsg = encodeURIComponent(`Olá ${driverName || "motorista"}, tudo bem? Aqui é da equipe Conecta 99!`);
+      const textMsg = encodeURIComponent(`Bom dia`);
       return {
         cleanPhone: fullPhone,
         waUrl: `https://wa.me/${fullPhone}?text=${textMsg}`
@@ -1010,7 +1010,7 @@
         if (!isDatabaseLoaded) {
           const ok = await loadGitHubDatabase();
           if (!ok) {
-            errorEl.textContent = "Não foi possível ler a base de dados. Verifique se o repositório está configurado como Público (Public) ou se o caminho do CSV está correto.";
+            errorEl.textContent = "Não foi possível ler a base de dados.";
             errorEl.classList.remove("hidden");
             return;
           }

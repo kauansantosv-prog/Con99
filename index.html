@@ -391,11 +391,11 @@
        LÓGICA DA APLICAÇÃO E INTEGRAÇÃO SOMENTE LEITURA COM GITHUB CSV
   ======================================================================== -->
   <script>
-    // Se colocar o arquivo CSV na mesma pasta do index.html, troque a URL abaixo por "./nome-do-arquivo.csv"
-    const GITHUB_MAIN_CSV_URL = "https://raw.githubusercontent.com/kauansantosv-prog/teste/main/teste%20-%20Sheet1.csv";
+    // URL Raw do repositório Con99 (ALLBaseSite - Sheet1.csv)
+    const GITHUB_MAIN_CSV_URL = "https://raw.githubusercontent.com/kauansantosv-prog/Con99/main/ALLBaseSite%20-%20Sheet1.csv";
     const GITHUB_FALLBACK_URLS = [
       GITHUB_MAIN_CSV_URL,
-      "https://cdn.jsdelivr.net/gh/kauansantosv-prog/teste@main/teste%20-%20Sheet1.csv",
+      "https://cdn.jsdelivr.net/gh/kauansantosv-prog/Con99@main/ALLBaseSite%20-%20Sheet1.csv",
       `https://api.allorigins.win/raw?url=${encodeURIComponent(GITHUB_MAIN_CSV_URL)}`
     ];
     const STORAGE_SESSION_KEY = "conecta99_session_id";
@@ -571,7 +571,7 @@
         ? "55" + digitsOnly
         : digitsOnly;
 
-      const textMsg = encodeURIComponent(`Olá, tudo bem?`);
+      const textMsg = encodeURIComponent(`Olá ${driverName || "motorista"}, tudo bem? Aqui é da equipe Conecta 99!`);
       return {
         cleanPhone: fullPhone,
         waUrl: `https://wa.me/${fullPhone}?text=${textMsg}`
